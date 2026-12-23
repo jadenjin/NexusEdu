@@ -1,0 +1,78 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: nexusedu-pg
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-nexusedu}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-nexusedu123}
+      POSTGRES_DB: ${POSTGRES_DB:-nexusedu}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+      - ./backend/migrations/000001_init.up.sql:/docker-entrypoint-initdb.d/01_init.sql:ro
+      - ./backend/migrations/000002_seed.sql:/docker-entrypoint-initdb.d/02_seed.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-nexusedu} -d ${POSTGRES_DB:-nexusedu}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  # 独立拆分的试卷解析微服务（支持 Word .docx / PDF .pdf / 扫描件 OCR 与 Vision 大模型扩展）
+  paper-parser:
+    build:
+      context: ./paper-parser
+      dockerfile: Dockerfile
+    container_name: nexusedu-parser
+    restart: unless-stopped
+    environment:
+      PARSER_PORT: "8081"
+      OCR_ENDPOINT: ${OCR_ENDPOINT:-}
+      OCR_API_KEY: ${OCR_API_KEY:-}
+      VISION_BASE_URL: ${VISION_BASE_URL:-}
+      VISION_API_KEY: ${VISION_API_KEY:-}
+      VISION_MODEL: ${VISION_MODEL:-gpt-4o-mini}
+    ports:
+      - "8081:8081"
+
+  backend:
+    build:
+      context: .
+      dockerfile: ./backend/Dockerfile
+    container_name: nexusedu-backend
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+      paper-parser:
+        condition: service_started
+    environment:
+      SERVER_PORT: "8080"
+      DATABASE_URL: postgres://${POSTGRES_USER:-nexusedu}:${POSTGRES_PASSWORD:-nexusedu123}@postgres:5432/${POSTGRES_DB:-nexusedu}?sslmode=disable
+      JWT_SECRET: ${JWT_SECRET:-nexusedu-prod-secret-please-change}
+      UPLOAD_DIR: /app/data/uploads
+      PUBLIC_UPLOAD_BASE: /uploads
+      PARSER_SERVICE_URL: http://paper-parser:8081
+      AI_BASE_URL: ${AI_BASE_URL:-https://api.openai.com/v1}
+      AI_API_KEY: ${AI_API_KEY:-}
+      AI_MODEL: ${AI_MODEL:-gpt-4o-mini}
+    volumes:
+      - uploads_data:/app/data/uploads
+    ports:
+      - "8080:8080"
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: nexusedu-frontend
+    restart: unless-stopped
+    depends_on:
+      - backend
+    ports:
+      - "80:80"
+
+volumes:
+  pg_data:
+  uploads_data:

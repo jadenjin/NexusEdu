@@ -1,0 +1,1170 @@
+[
+  {
+    "grade": "三年级",
+    "subjects": [
+      {
+        "subject": "数学",
+        "classTypes": [
+          {
+            "classType": "成长班",
+            "modules": [
+              {
+                "module": "计算",
+                "lessons": [
+                  { "lessonNo": 1, "topic": "混合运算与数量关系", "points": ["混合运算", "巧填算符", "数量关系"] },
+                  { "lessonNo": 2, "topic": "乘法应用", "points": ["乘法竖式", "积的特征", "错中求解"] },
+                  { "lessonNo": 9, "topic": "两三位数除以一位数(二)", "points": ["除法笔算", "进一法、去尾法的应用", "商的位数", "估算"] }
+                ]
+              },
+              {
+                "module": "数与代数",
+                "lessons": [
+                  { "lessonNo": 3, "topic": "克、千克、吨", "points": ["认识克、千克、吨", "单位换算", "综合运用"] }
+                ]
+              },
+              {
+                "module": "组合",
+                "lessons": [
+                  { "lessonNo": 4, "topic": "等量代换", "points": ["基础等量代换", "等量代换进阶", "综合应用"] }
+                ]
+              },
+              {
+                "module": "应用",
+                "lessons": [
+                  { "lessonNo": 5, "topic": "周期问题", "points": ["基础周期", "复杂周期", "周期问题进阶"] },
+                  { "lessonNo": 6, "topic": "盈亏问题", "points": ["基本盈亏问题", "复杂盈亏问题", "盈亏问题进阶"] },
+                  { "lessonNo": 10, "topic": "两三位数除以一位数(三)", "points": ["除法算理理解", "商的特征", "错中求解"] },
+                  { "lessonNo": 11, "topic": "植树问题", "points": ["直线型植树问题", "环形植树问题", "方形植树问题"] },
+                  { "lessonNo": 12, "topic": "和倍问题", "points": ["基础和倍问题", "暗和", "多个对象"] },
+                  { "lessonNo": 13, "topic": "差倍问题", "points": ["整数差倍问题", "暗差", "多个对象"] },
+                  { "lessonNo": 14, "topic": "行程问题", "points": ["速度、时间、路程", "行程问题进阶", "基础相遇追及"] },
+                  { "lessonNo": 15, "topic": "观察物体", "points": ["从不同方向观察物体", "摆长方体或正方体", "摆组合体"] },
+                  { "lessonNo": 16, "topic": "重叠问题", "points": ["认识韦恩图", "双非型二量重叠", "重叠问题进阶"] }
+                ]
+              },
+              {
+                "module": "几何",
+                "lessons": [
+                  { "lessonNo": 8, "topic": "平移、旋转和轴对称", "points": ["平移", "轴对称", "旋转综合"] }
+                ]
+              }
+            ]
+          },
+          {
+            "classType": "实验班",
+            "modules": [
+              {
+                "module": "计算",
+                "lessons": [
+                  { "lessonNo": 1, "topic": "添运算符号", "points": ["巧填算符", "24点(3×8/4×6)", "24点直接加减与升天法"] },
+                  { "lessonNo": 2, "topic": "乘法综合应用", "points": ["乘法竖式", "积的特征", "错中求解", "数与形"] },
+                  { "lessonNo": 3, "topic": "乘法巧算", "points": ["乘法交换律和结合律", "乘法分配律", "特殊数的巧算"] },
+                  { "lessonNo": 8, "topic": "两三位数除以一位数(二)", "points": ["除法算理理解", "商的特征", "错中求解"] }
+                ]
+              },
+              {
+                "module": "数与代数",
+                "lessons": [
+                  { "lessonNo": 4, "topic": "质量单位", "points": ["认识克、千克、吨", "单位换算", "综合运用"] }
+                ]
+              },
+              {
+                "module": "组合",
+                "lessons": [
+                  { "lessonNo": 5, "topic": "等量代换", "points": ["基础等量代换", "等量代换进阶", "综合应用"] },
+                  { "lessonNo": 16, "topic": "数学趣题", "points": ["蜗牛爬井", "空瓶换水", "24点"] }
+                ]
+              },
+              {
+                "module": "应用",
+                "lessons": [
+                  { "lessonNo": 6, "topic": "盈亏问题", "points": ["基本盈亏问题", "复杂盈亏问题", "盈亏问题进阶"] },
+                  { "lessonNo": 9, "topic": "归一归总问题", "points": ["单归一问题", "双归一问题", "归一归总问题"] },
+                  { "lessonNo": 10, "topic": "和倍问题", "points": ["基础和倍问题", "暗和", "多个对象"] },
+                  { "lessonNo": 11, "topic": "差倍问题", "points": ["基础差倍问题", "暗差", "多个对象"] },
+                  { "lessonNo": 12, "topic": "行程问题", "points": ["行程问题进阶", "基础相遇追及"] },
+                  { "lessonNo": 14, "topic": "重叠问题", "points": ["认识韦恩图", "双非型二量重叠", "重叠问题进阶"] },
+                  { "lessonNo": 15, "topic": "页码问题", "points": ["从书的页数计算数字个数", "计算某个数字出现的次数", "页码和"] }
+                ]
+              },
+              {
+                "module": "几何",
+                "lessons": [
+                  { "lessonNo": 13, "topic": "观察物体", "points": ["从不同方向观察物体", "摆长方体或正方体", "摆组合体"] }
+                ]
+              }
+            ]
+          },
+          {
+            "classType": "创新班",
+            "modules": [
+              {
+                "module": "应用",
+                "lessons": [
+                  { "lessonNo": 1, "topic": "和倍问题", "points": ["整倍和倍问题", "非整倍和倍问题"] },
+                  { "lessonNo": 2, "topic": "差倍问题", "points": ["整倍差倍问题", "非整倍差倍问题"] },
+                  { "lessonNo": 7, "topic": "移多补少", "points": ["给完一样多", "给完还多", "给完还少", "“暗差型”差倍问题"] },
+                  { "lessonNo": 10, "topic": "面积计算", "points": ["感知面积的概念、单位", "面积的计算方法", "面积的简单应用题"] },
+                  { "lessonNo": 11, "topic": "鸡兔同笼(一)", "points": ["假设法解决经典鸡兔同笼问题", "鸡兔同笼变型问题"] },
+                  { "lessonNo": 12, "topic": "鸡兔同笼(二)", "points": ["分组法解决鸡兔同笼问题"] },
+                  { "lessonNo": 13, "topic": "逻辑推理", "points": ["比较型逻辑推理", "条件型逻辑推理", "真假型逻辑推理"] }
+                ]
+              },
+              {
+                "module": "计算",
+                "lessons": [
+                  { "lessonNo": 3, "topic": "乘法巧算", "points": ["乘法凑整", "乘法交换律", "乘法结合律", "拆补凑整"] },
+                  { "lessonNo": 4, "topic": "除法竖式(一)", "points": ["两位数除以一位数", "三位数除以一位数"] },
+                  { "lessonNo": 5, "topic": "除法竖式(二)", "points": ["三位数除以一位数(商中间带0)", "三位数除以一位数(商末尾带0)", "除法应用题"] },
+                  { "lessonNo": 6, "topic": "除法巧算", "points": ["基础除法巧算", "乘除法混合巧算"] },
+                  { "lessonNo": 14, "topic": "周期问题", "points": ["认识生活中的周期现象", "求第几个数是多少", "求某个数出现了多少次", "求几个数的和是多少"] },
+                  { "lessonNo": 16, "topic": "数独", "points": ["四宫数独(基础+变型)", "基础六宫数独", "基础九宫数独"] }
+                ]
+              },
+              {
+                "module": "组合与计数",
+                "lessons": [
+                  { "lessonNo": 9, "topic": "等量代换", "points": ["基础等量代换问题", "整体代换", "等量代换应用题"] },
+                  { "lessonNo": 15, "topic": "计数", "points": ["分堆问题", "有序拆数"] }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "英语",
+        "classTypes": [
+          {
+            "classType": "成长班",
+            "lessons": [
+              { "lessonNo": 1, "topic": "Unit1 Hello!", "points": ["hello/hi问候词汇", "Good morning/afternoon句型", "字母Aa-Dd认读书写"] },
+              { "lessonNo": 2, "topic": "Unit2 What's your name?(1)", "points": ["my/your/name词汇", "What's your name?/I'm...句型", "字母Ee-Gg认读书写"] },
+              { "lessonNo": 3, "topic": "Unit2 What's your name?(2)", "points": ["be动词am/is/are基础用法与缩写", "英文姓名书写规范", "Nice to meet you交际用语"] },
+              { "lessonNo": 4, "topic": "Unit3 Are you Su Hai?(1)", "points": ["Are you...?句型及肯否回答", "字母Hh-Kk认读书写"] },
+              { "lessonNo": 5, "topic": "Unit3 Are you Su Hai?(2)", "points": ["yes/with/you're核心词汇", "对话阅读与打招呼操练"] },
+              { "lessonNo": 6, "topic": "Unit4 This is my friend(1)", "points": ["This is...介绍他人句型", "字母Ll-Nn认读书写"] },
+              { "lessonNo": 7, "topic": "Unit4 This is my friend(2)", "points": ["He/She is my friend句型", "介绍个人物品"] },
+              { "lessonNo": 9, "topic": "Unit5 She's my mother(1)", "points": ["核心家庭成员词汇", "Who's she/he?句型及回答", "字母Oo-Qq认读书写"] },
+              { "lessonNo": 10, "topic": "Unit5 She's my mother(2)", "points": ["Good evening晚间问候", "家庭成员情景对话"] },
+              { "lessonNo": 11, "topic": "Unit6 Is he your grandpa?(1)", "points": ["拓展家庭成员词汇", "Is he/she your...?句型及回答", "字母Rr-Tt认读书写"] },
+              { "lessonNo": 12, "topic": "Unit6 Is he your grandpa?(2)", "points": ["家庭树制作与大家庭介绍"] },
+              { "lessonNo": 13, "topic": "Unit7 Happy Birthday!(1)", "points": ["one-ten数字词汇", "How old are you?句型", "字母Uu-Ww认读书写"] },
+              { "lessonNo": 14, "topic": "Unit7 Happy Birthday!(2)", "points": ["Can I help you?/Here you are购物交际句型"] },
+              { "lessonNo": 15, "topic": "Unit8 I can do this for you(1)", "points": ["can/sing/draw/dance能力词汇", "I can...句型", "字母Xx-Zz认读书写"] },
+              { "lessonNo": 16, "topic": "Unit8 I can do this for you(2)", "points": ["He/She can...谈论他人能力句型"] }
+            ]
+          },
+          {
+            "classType": "实验班",
+            "lessons": [
+              { "lessonNo": 1, "topic": "文具: That's my book.", "points": ["文具词汇", "this/that肯否及一般疑问句", "短元音/ɪ/拼读"] },
+              { "lessonNo": 2, "topic": "食物: What's this, Mum?", "points": ["食物词汇", "What's this/that?问答", "不定冠词a/an用法"] },
+              { "lessonNo": 3, "topic": "数字年龄: I'm ten!", "points": ["1-10数字", "How old are you问答", "be动词I'm/You're肯否"] },
+              { "lessonNo": 4, "topic": "人物外貌: Flora is tall.", "points": ["外貌形容词", "He's/She's及Is he/she...?问答", "i-e/o-e开音节拼读"] },
+              { "lessonNo": 5, "topic": "职业: I'm a doctor.", "points": ["职业词汇", "am/is/are完整肯否疑问体系", "sh字母组合拼读"] },
+              { "lessonNo": 6, "topic": "小动物: This is his rabbit.", "points": ["动物单词", "his/her物主代词", "it's与its辨析", "ch字母组合拼读"] },
+              { "lessonNo": 7, "topic": "衣物颜色: What colour is your T-shirt?", "points": ["衣物颜色词汇", "What colour is...句型", "ee字母组合拼读"] },
+              { "lessonNo": 8, "topic": "方位介词: Where's my bone?", "points": ["in/on/under/behind/in front of", "Where's...句型", "oo字母组合拼读"] },
+              { "lessonNo": 11, "topic": "家庭成员: That's my father!", "points": ["家庭成员词汇", "Is that...?用it作答规则"] },
+              { "lessonNo": 12, "topic": "人物识别", "points": ["Who's this/that?特殊疑问句", "-er后缀发音"] },
+              { "lessonNo": 13, "topic": "房屋房间: This is our house.", "points": ["房间单词", "物主代词our/your/their"] },
+              { "lessonNo": 14, "topic": "房间方位", "points": ["next to/between方位介词"] },
+              { "lessonNo": 15, "topic": "室内物品", "points": ["家居物品单词", "There is/There isn't句型", "all字母组合拼读"] },
+              { "lessonNo": 16, "topic": "室内物品问答", "points": ["Is there a/an...?问答"] },
+              { "lessonNo": 17, "topic": "时间三餐: It's time for lunch!", "points": ["时间与三餐词汇", "数字eleven-twelve"] }
+            ]
+          },
+          {
+            "classType": "创新班",
+            "lessons": [
+              { "lessonNo": 1, "topic": "Clothes (1)", "points": ["服饰四会三会词汇", "复数名词所有格用法"] },
+              { "lessonNo": 2, "topic": "Clothes (2)", "points": ["名词所有格与形物代转换", "疑问代词whose用法", "dr/tr字母组合拼读"] },
+              { "lessonNo": 3, "topic": "Pets (1)", "points": ["宠物词汇", "人称代词与be动词肯否句"] },
+              { "lessonNo": 4, "topic": "Pets (2)", "points": ["复数人称代词与be动词疑问句", "ir字母组合拼读"] },
+              { "lessonNo": 5, "topic": "Flowers! (1)", "points": ["there is与there are肯否句式"] },
+              { "lessonNo": 6, "topic": "Flowers! (2)", "points": ["there are疑问句与答句", "ow字母组合拼读"] },
+              { "lessonNo": 9, "topic": "Numbers (1)", "points": ["13-20数字单词", "how many句型", "序数词用法与变化规则"] },
+              { "lessonNo": 10, "topic": "Numbers (2)", "points": ["数字听力提取", "wh字母组合拼读"] },
+              { "lessonNo": 11, "topic": "Food (1)", "points": ["食物词汇", "祈使句do型肯定句式"] },
+              { "lessonNo": 12, "topic": "Food (2)", "points": ["祈使句do型否定句式", "ou字母组合拼读"] },
+              { "lessonNo": 13, "topic": "Activities (1)", "points": ["活动词汇", "情态动词can表示能力用法"] },
+              { "lessonNo": 14, "topic": "Activities (2)", "points": ["can引导疑问句与答句", "ar字母组合拼读"] },
+              { "lessonNo": 15, "topic": "Family & Friends (1)", "points": ["人称代词、be动词、形物代与特殊疑问词综合"] },
+              { "lessonNo": 16, "topic": "Family & Friends (2)", "points": ["指示代词、there be句型与名词所有格综合"] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "grade": "四年级",
+    "subjects": [
+      {
+        "subject": "数学",
+        "classTypes": [
+          {
+            "classType": "成长班",
+            "modules": [
+              {
+                "module": "计算",
+                "lessons": [
+                  { "lessonNo": 1, "topic": "三位数除以两位数(二)", "points": ["商的变化规律", "数字谜"] },
+                  { "lessonNo": 8, "topic": "整数四则混合运算(一)", "points": ["基本计算", "嵌套括号", "四则混合运算应用"] },
+                  { "lessonNo": 10, "topic": "简算综合", "points": ["等差数列求项数", "等差数列求和", "巧妙求和"] },
+                  { "lessonNo": 14, "topic": "三位数乘两位数", "points": ["基础笔算", "笔算进阶", "乘法应用"] },
+                  { "lessonNo": 15, "topic": "三位数乘两位数进阶", "points": ["积的特征", "积的变化规律", "积最大与最小", "综合运用"] }
+                ]
+              },
+              {
+                "module": "应用题",
+                "lessons": [
+                  { "lessonNo": 2, "topic": "购买问题", "points": ["基本购买问题", "买几送一问题", "组合购买问题"] },
+                  { "lessonNo": 5, "topic": "解决问题的策略", "points": ["基本行程问题", "往返问题"] },
+                  { "lessonNo": 7, "topic": "平均数问题", "points": ["四则混合运算应用题"] },
+                  { "lessonNo": 16, "topic": "空瓶换水", "points": ["买n瓶最多喝几瓶", "总瓶数计算"] }
+                ]
+              },
+              {
+                "module": "几何",
+                "lessons": [
+                  { "lessonNo": 3, "topic": "周长进阶", "points": ["不规则图形周长", "平移法求周长", "长和宽变化求周长"] },
+                  { "lessonNo": 4, "topic": "面积进阶", "points": ["不规则图形面积", "面积增减"] }
+                ]
+              },
+              {
+                "module": "行程",
+                "lessons": [
+                  { "lessonNo": 6, "topic": "我们在路上(平均数)", "points": ["平均数基本计算", "基准数法", "平均数的应用"] },
+                  { "lessonNo": 11, "topic": "相遇问题", "points": ["基本相遇问题", "相遇中的先走问题", "相遇中的相距问题"] },
+                  { "lessonNo": 12, "topic": "追及问题", "points": ["基本追及问题", "追及中的相距问题"] }
+                ]
+              },
+              {
+                "module": "数的认识",
+                "lessons": [
+                  { "lessonNo": 13, "topic": "认识多位数(二)", "points": ["运用倒推法解决近似数", "多位数数字之和", "添去数字与差倍问题"] }
+                ]
+              }
+            ]
+          },
+          {
+            "classType": "实验班",
+            "modules": [
+              {
+                "module": "计算",
+                "lessons": [
+                  { "lessonNo": 1, "topic": "三位数除以两位数(二)", "points": ["商不变的规律", "商的变化规律", "除法应用题", "竖式谜"] },
+                  { "lessonNo": 10, "topic": "等差数列求和", "points": ["等差数列求项数", "基本公式", "中项定理", "综合运用"] }
+                ]
+              },
+              {
+                "module": "几何",
+                "lessons": [
+                  { "lessonNo": 2, "topic": "周长进阶", "points": ["周长基础", "平移法求周长", "图形的剪拼"] },
+                  { "lessonNo": 3, "topic": "面积进阶", "points": ["基本公式", "平移法求面积", "一面靠墙求面积", "增减变化"] }
+                ]
+              },
+              {
+                "module": "应用题",
+                "lessons": [
+                  { "lessonNo": 4, "topic": "解决问题的策略", "points": ["归一问题", "分段收费", "不变量的和差倍问题"] },
+                  { "lessonNo": 6, "topic": "盈亏问题(二)", "points": ["盈亏型", "盈盈型", "亏亏型", "转化类盈亏问题"] },
+                  { "lessonNo": 7, "topic": "年龄问题", "points": ["和倍+年龄问题", "差倍+年龄问题", "当当型年龄问题"] },
+                  { "lessonNo": 8, "topic": "还原问题二", "points": ["基础还原", "复杂还原", "还原进阶"] },
+                  { "lessonNo": 14, "topic": "两三位数乘两位数", "points": ["基础笔算", "笔算进阶", "积的特征", "综合运用"] },
+                  { "lessonNo": 15, "topic": "雉兔各几何(鸡兔同笼)", "points": ["列表法解鸡兔同笼", "假设法解鸡兔同笼", "鸡兔同笼变例"] },
+                  { "lessonNo": 16, "topic": "方阵问题", "points": ["方阵的认识", "方阵最外层的数量", "方阵相邻两层间的关系"] }
+                ]
+              },
+              {
+                "module": "行程",
+                "lessons": [
+                  { "lessonNo": 5, "topic": "相遇问题", "points": ["基本相遇问题", "相距问题", "先走问题"] },
+                  { "lessonNo": 11, "topic": "追及问题", "points": ["基本追及问题", "相距问题", "先走问题"] }
+                ]
+              },
+              {
+                "module": "数的认识",
+                "lessons": [
+                  { "lessonNo": 12, "topic": "多位数的认识一", "points": ["数位与计算单位", "大数的读写", "大数大小比较与改写"] },
+                  { "lessonNo": 13, "topic": "多位数的认识二", "points": ["倒推法解决近似数", "多位数数字之和", "添去数字与差倍问题"] }
+                ]
+              }
+            ]
+          },
+          {
+            "classType": "创新班",
+            "modules": [
+              {
+                "module": "计算",
+                "lessons": [
+                  { "lessonNo": 1, "topic": "整数巧算", "points": ["加减凑整", "分组计算", "乘法分配律(拆数/提取公因数/补1/二次分配)"] },
+                  { "lessonNo": 6, "topic": "小数的计算", "points": ["小数的认识", "小数加减计算", "小数乘除计算", "小数简便计算"] },
+                  { "lessonNo": 9, "topic": "解复杂方程", "points": ["解简易方程", "解复杂方程"] },
+                  { "lessonNo": 10, "topic": "等差数列", "points": ["认识等差数列", "求项数和第n项", "等差数列求和", "中项定理"] }
+                ]
+              },
+              {
+                "module": "组合与计数",
+                "lessons": [
+                  { "lessonNo": 2, "topic": "容斥原理", "points": ["简单枚举", "求总数/部分/重叠", "复杂的二量重叠(结合整除)"] },
+                  { "lessonNo": 3, "topic": "加乘原理 II", "points": ["乘法原理优限法与排除法", "加乘原理综合", "区域染色问题"] },
+                  { "lessonNo": 16, "topic": "体育比赛中的数学", "points": ["淘汰赛与单循环赛", "不完全场次", "积分制度求解"] }
+                ]
+              },
+              {
+                "module": "几何",
+                "lessons": [
+                  { "lessonNo": 4, "topic": "巧求面积", "points": ["割补法", "分割法", "图形重叠求面积", "添补法", "旋转法"] }
+                ]
+              },
+              {
+                "module": "行程",
+                "lessons": [
+                  { "lessonNo": 5, "topic": "追及问题", "points": ["求时间/速度", "先走与相距", "中间耽误", "中点相遇与速度和差"] },
+                  { "lessonNo": 12, "topic": "火车过静物", "points": ["火车过杆", "火车过桥求速度/车长/桥长", "排队过桥问题"] },
+                  { "lessonNo": 13, "topic": "火车过“动”物", "points": ["火车过动人相遇追及", "火车与火车上的人相遇追及", "两列火车相遇追及"] },
+                  { "lessonNo": 15, "topic": "环形跑道", "points": ["同地与异地相遇追及", "多次相遇与追及"] }
+                ]
+              },
+              {
+                "module": "应用",
+                "lessons": [
+                  { "lessonNo": 8, "topic": "平均数", "points": ["直接求平均数", "加权平均数", "改数与数量变化", "移多补少"] },
+                  { "lessonNo": 11, "topic": "列方程解应用题", "points": ["直接设未知数", "间接设未知数"] },
+                  { "lessonNo": 14, "topic": "还原问题", "points": ["算式还原法", "取走一半多/少", "多对象列表还原法"] }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "语文",
+        "classTypes": [
+          {
+            "classType": "成长班",
+            "modules": [
+              {
+                "module": "阅读",
+                "lessons": [
+                  { "lessonNo": 1, "topic": "多角度分析", "points": ["阅读提问常见角度", "解决问题常见方法"] },
+                  { "lessonNo": 5, "topic": "体会文章的思想感情", "points": ["概括文章思想感情常见题型与方法"] },
+                  { "lessonNo": 6, "topic": "批注式文学理解", "points": ["作批注的位置与常见内容", "批注方法"] },
+                  { "lessonNo": 9, "topic": "体会人物心情", "points": ["通过动作、语言、神态体会人物心情"] },
+                  { "lessonNo": 15, "topic": "段落梳理概括", "points": ["划分段落层次", "概括段落大意"] },
+                  { "lessonNo": 16, "topic": "名篇精读·《汤姆刷墙》", "points": ["常用人物描写方法及作用"] }
+                ]
+              },
+              {
+                "module": "基础与古诗文",
+                "lessons": [
+                  { "lessonNo": 3, "topic": "修改病句", "points": ["病句常见类型", "修改符号使用"] },
+                  { "lessonNo": 10, "topic": "古诗阅读", "points": ["理解古诗内容", "体会诗人情感"] },
+                  { "lessonNo": 12, "topic": "句子仿写", "points": ["修辞手法判断", "句子仿写方法"] },
+                  { "lessonNo": 13, "topic": "古文悠悠传千载", "points": ["小古文基本内容理解", "主旨情感分析"] }
+                ]
+              },
+              {
+                "module": "写作",
+                "lessons": [
+                  { "lessonNo": 2, "topic": "我的家人", "points": ["用具体事例或日常表现写出家人特点"] },
+                  { "lessonNo": 4, "topic": "我和__过一天", "points": ["童话神话人物特点提炼与想象叙事"] },
+                  { "lessonNo": 8, "topic": "中国的世界文化遗产", "points": ["抓取关键信息有条理介绍文化遗产"] },
+                  { "lessonNo": 11, "topic": "我的心儿怦怦跳", "points": ["心理描写方法"] },
+                  { "lessonNo": 14, "topic": "书信体文学创编", "points": ["书信体格式特点与写作"] }
+                ]
+              }
+            ]
+          },
+          {
+            "classType": "实验班",
+            "modules": [
+              {
+                "module": "阅读",
+                "lessons": [
+                  { "lessonNo": 1, "topic": "多角度分析", "points": ["内容、结构、写法、主旨四大提问角度"] },
+                  { "lessonNo": 5, "topic": "体会文章的思想感情", "points": ["抓关键词句、析言行、品环境、悟主旨路径"] },
+                  { "lessonNo": 6, "topic": "批注式文学理解", "points": ["内容理解、写法赏析、情感体会、疑问思考四类批注"] },
+                  { "lessonNo": 9, "topic": "体会人物心情", "points": ["动作+语言+神态+心理多维分析方法"] },
+                  { "lessonNo": 15, "topic": "段落梳理概括", "points": ["划分段落层次与概括段意"] },
+                  { "lessonNo": 16, "topic": "名篇精读·《汤姆刷墙》", "points": ["人物描写方法及作用题型"] }
+                ]
+              },
+              {
+                "module": "基础与古诗文",
+                "lessons": [
+                  { "lessonNo": 3, "topic": "修改病句", "points": ["成分残缺、搭配不当、语序混乱、表意不明、逻辑错误辨析与修改"] },
+                  { "lessonNo": 10, "topic": "古诗阅读", "points": ["意象-意境-情感古诗鉴赏路径"] },
+                  { "lessonNo": 12, "topic": "句子仿写", "points": ["比喻、拟人、排比、设问效果及高阶仿写"] },
+                  { "lessonNo": 13, "topic": "古文悠悠传千载", "points": ["一词多义、古今异义、词类活用及小古文鉴赏"] }
+                ]
+              },
+              {
+                "module": "写作",
+                "lessons": [
+                  { "lessonNo": 2, "topic": "我的家人", "points": ["典型事例+细节描写+情感升华写人结构"] },
+                  { "lessonNo": 4, "topic": "我和__过一天", "points": ["场景构建-情节推进-情感共鸣想象写作法"] },
+                  { "lessonNo": 8, "topic": "记一次游戏", "points": ["细节描写突出高潮与侧面烘托"] },
+                  { "lessonNo": 11, "topic": "我的心儿怦怦跳", "points": ["心理动作神态综合描写与虚实结合"] },
+                  { "lessonNo": 14, "topic": "书信体文学创编", "points": ["书信格式与抓关键词-析手法-悟主旨"] }
+                ]
+              }
+            ]
+          },
+          {
+            "classType": "创新班",
+            "modules": [
+              {
+                "module": "古典诗词",
+                "lessons": [
+                  { "lessonNo": 1, "topic": "范仲淹--先天下之忧而忧", "points": ["北宋历史背景", "赏析《渔家傲·秋思》"] },
+                  { "lessonNo": 5, "topic": "欧阳修--醉翁之意不在酒", "points": ["赏析《醉翁亭记》(节选)"] },
+                  { "lessonNo": 9, "topic": "王安石--这个宰相不寻常", "points": ["赏析《桂枝香·金陵怀古》"] },
+                  { "lessonNo": 12, "topic": "苏轼(上)", "points": ["赏析《水调歌头·明月几时有》"] },
+                  { "lessonNo": 13, "topic": "苏轼(下)", "points": ["赏析《念奴娇·赤壁怀古》"] }
+                ]
+              },
+              {
+                "module": "外国文学",
+                "lessons": [
+                  { "lessonNo": 2, "topic": "笛福--英国小说之父", "points": ["赏析《鲁滨逊漂流记》(节选)"] },
+                  { "lessonNo": 6, "topic": "斯威夫特--讽刺小说大师", "points": ["赏析《格列佛游记》(节选)"] },
+                  { "lessonNo": 10, "topic": "歌德--德国大文豪", "points": ["赏析《浮士德》(节选)"] },
+                  { "lessonNo": 14, "topic": "大仲马--通俗小说之王", "points": ["赏析《基督山伯爵》(节选)"] },
+                  { "lessonNo": 15, "topic": "雨果--人道主义者", "points": ["赏析《悲惨世界》(节选)"] }
+                ]
+              },
+              {
+                "module": "现代文阅读",
+                "lessons": [
+                  { "lessonNo": 3, "topic": "剖析人物描写", "points": ["人物描写方法及作用", "人物形象分析"] },
+                  { "lessonNo": 8, "topic": "修辞兄弟进阶", "points": ["排比、对比、反复区分与运用"] },
+                  { "lessonNo": 11, "topic": "你好，说明文", "points": ["说明对象特征", "说明顺序与说明方法", "说明文语言特点"] }
+                ]
+              },
+              {
+                "module": "写作",
+                "lessons": [
+                  { "lessonNo": 4, "topic": "学“物变人”", "points": ["“物变人”写作技法"] },
+                  { "lessonNo": 7, "topic": "学“格物致知”", "points": ["“格物致知”写作技法"] },
+                  { "lessonNo": 16, "topic": "学“故事图表”", "points": ["“故事图表”写作技法"] }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "英语",
+        "classTypes": [
+          {
+            "classType": "成长班",
+            "lessons": [
+              { "lessonNo": 1, "topic": "Our school subjects", "points": ["学科名称词汇", "一般现在时喜好表达", "all/best用法"] },
+              { "lessonNo": 2, "topic": "My day (1)", "points": ["日常活动动词短语", "整点时间表达法", "基数词1-100"] },
+              { "lessonNo": 3, "topic": "My day (2)", "points": ["祈使句肯否形式", "提建议句型"] },
+              { "lessonNo": 4, "topic": "My week (1)", "points": ["星期名称词汇", "介词on用于星期前", "when与what time辨析", "字母w发音"] },
+              { "lessonNo": 5, "topic": "My week (2)", "points": ["周末活动规划与when/what time巩固"] },
+              { "lessonNo": 6, "topic": "I like sport (1)", "points": ["运动词汇", "like+名词/动名词", "play/go搭配规则"] },
+              { "lessonNo": 7, "topic": "I like sport (2)", "points": ["运动喜好调查与邀请表达"] },
+              { "lessonNo": 10, "topic": "Different toys, same fun (1)", "points": ["玩具词汇", "询问拥有、归属与数量句型"] },
+              { "lessonNo": 11, "topic": "Different toys, same fun (2)", "points": ["物品归属与数量对话巩固"] },
+              { "lessonNo": 12, "topic": "Weather (1)", "points": ["天气形容词与温度词汇", "询问与描述天气句型"] },
+              { "lessonNo": 13, "topic": "Weather (2)", "points": ["It's+天气形容词", "介词in表地点"] },
+              { "lessonNo": 14, "topic": "Seasons (1)", "points": ["季节词汇", "询问与描述季节特征句型"] },
+              { "lessonNo": 15, "topic": "Seasons (2)", "points": ["季节前用in", "because表达原因", "go+动名词"] },
+              { "lessonNo": 16, "topic": "What we wear (1)", "points": ["衣物词汇", "询问与描述穿着句型"] },
+              { "lessonNo": 17, "topic": "What we wear (2)", "points": ["衣物单复数规则", "wear表穿着状态"] }
+            ]
+          },
+          {
+            "classType": "实验班",
+            "lessons": [
+              { "lessonNo": 1, "topic": "Jobs", "points": ["职业词汇", "名词变复数不规则变化规则"] },
+              { "lessonNo": 2, "topic": "Ice creams", "points": ["食物与感受词汇", "形容词用法及位置规则", "there be句型描述图片"] },
+              { "lessonNo": 3, "topic": "Books", "points": ["日常物品词汇", "人称代词宾格用法"] },
+              { "lessonNo": 4, "topic": "Grammar Special (1)", "points": ["主格与形物代区分", "双宾语结构", "指示代词用法"] },
+              { "lessonNo": 5, "topic": "Kitchen", "points": ["厨房词汇", "方位介词in/on/at", "冠词a/an/the泛指特指", "There be肯否式"] },
+              { "lessonNo": 6, "topic": "Living Room", "points": ["客厅词汇", "There be疑问式及回答", "near/above介词", "some和any区分"] },
+              { "lessonNo": 10, "topic": "Cleaning", "points": ["家务词汇", "祈使句do型", "must表必须用法"] },
+              { "lessonNo": 11, "topic": "In the Garden", "points": ["花园词汇", "现在进行时肯定式与动词-ing变化规则"] },
+              { "lessonNo": 12, "topic": "A Fine Day", "points": ["天气词汇", "现在进行时否定式和疑问式"] },
+              { "lessonNo": 13, "topic": "Grammar Special (2)", "points": ["情态动词can/may/must用法", "可数与不可数名词数量表达"] },
+              { "lessonNo": 14, "topic": "Village", "points": ["村庄词汇", "移动介词to/from等"] },
+              { "lessonNo": 15, "topic": "Making Bookshelf", "points": ["手工词汇", "一般将来时be going to结构", "现在进行时与一般将来时对比"] }
+            ]
+          },
+          {
+            "classType": "创新班",
+            "lessons": [
+              { "lessonNo": 1, "topic": "It was awesome (1)", "points": ["描述事物形容词", "be动词一般过去时"] },
+              { "lessonNo": 2, "topic": "It was awesome (2)", "points": ["KET听力抓取逻辑与生日派对写作"] },
+              { "lessonNo": 3, "topic": "It was awesome (3)", "points": ["情绪词汇与Activity days阅读"] },
+              { "lessonNo": 4, "topic": "What a great job (1)", "points": ["职业词汇", "规则动词一般过去时"] },
+              { "lessonNo": 5, "topic": "What a great job (2)", "points": ["一般过去时肯否定形式"] },
+              { "lessonNo": 6, "topic": "What a great job (3)", "points": ["KET听力细节与工作日叙事"] },
+              { "lessonNo": 8, "topic": "An exciting trip (1)", "points": ["假期词汇", "不规则动词一般过去时"] },
+              { "lessonNo": 9, "topic": "An exciting trip (2)", "points": ["规则/不规则动词过去式切换"] },
+              { "lessonNo": 10, "topic": "Favourite places (1)", "points": ["卧室家具词汇", "someone/anyone不定代词"] },
+              { "lessonNo": 11, "topic": "Favourite places (2)", "points": ["业余活动词汇与KET阅读解题"] },
+              { "lessonNo": 12, "topic": "Clothes and fashion", "points": ["服装词汇", "代词与限定词修饰"] },
+              { "lessonNo": 13, "topic": "Buying things (1)", "points": ["购物表达", "some/any/a lot of限定词"] },
+              { "lessonNo": 14, "topic": "Buying things (2)", "points": ["与for搭配的短语"] },
+              { "lessonNo": 15, "topic": "Buying things (3)", "points": ["消费趋势阅读与故事续写"] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "grade": "五年级",
+    "subjects": [
+      {
+        "subject": "数学",
+        "classTypes": [
+          {
+            "classType": "成长班",
+            "modules": [
+              {
+                "module": "应用题",
+                "lessons": [
+                  { "lessonNo": 1, "topic": "平均数问题", "points": ["基本平均数问题", "移多补少"] },
+                  { "lessonNo": 8, "topic": "小数的应用与分段计费", "points": ["基础应用", "分段计费", "应用综合"] },
+                  { "lessonNo": 9, "topic": "解决问题的策略", "points": ["分类枚举", "图形拼接", "综合运用"] }
+                ]
+              },
+              {
+                "module": "几何",
+                "lessons": [
+                  { "lessonNo": 2, "topic": "割补法巧求面积", "points": ["分割求面积", "拼补求面积", "综合应用"] },
+                  { "lessonNo": 3, "topic": "认识模型", "points": ["一半模型", "等高模型"] }
+                ]
+              },
+              {
+                "module": "计算",
+                "lessons": [
+                  { "lessonNo": 4, "topic": "小数乘法与应用", "points": ["基础计算", "积的变化规律", "综合应用"] },
+                  { "lessonNo": 5, "topic": "小数除法与应用", "points": ["基础计算", "循环小数", "除法应用"] },
+                  { "lessonNo": 7, "topic": "小数巧算", "points": ["加减巧算", "乘除巧算", "巧算综合"] },
+                  { "lessonNo": 16, "topic": "方程初步", "points": ["用字母表示数", "解方程"] }
+                ]
+              },
+              {
+                "module": "计数",
+                "lessons": [
+                  { "lessonNo": 10, "topic": "加乘原理", "points": ["加法原理", "乘法原理", "加乘原理综合"] }
+                ]
+              },
+              {
+                "module": "行程",
+                "lessons": [
+                  { "lessonNo": 11, "topic": "流水行船", "points": ["基础认识", "相遇追及", "综合进阶"] },
+                  { "lessonNo": 12, "topic": "环形跑道", "points": ["环形相遇", "环形追及", "综合应用"] }
+                ]
+              },
+              {
+                "module": "数论",
+                "lessons": [
+                  { "lessonNo": 13, "topic": "因倍质合(二)", "points": ["基本概念", "分解质因数", "综合运用"] },
+                  { "lessonNo": 14, "topic": "因数倍数综合", "points": ["基础概念", "基础运用", "综合进阶"] },
+                  { "lessonNo": 15, "topic": "定义新运算", "points": ["直接运算型", "观察规律型"] }
+                ]
+              }
+            ]
+          },
+          {
+            "classType": "实验班",
+            "modules": [
+              {
+                "module": "应用题",
+                "lessons": [
+                  { "lessonNo": 1, "topic": "平均数问题", "points": ["基本平均数问题", "移多补少"] }
+                ]
+              },
+              {
+                "module": "几何",
+                "lessons": [
+                  { "lessonNo": 2, "topic": "一半模型", "points": ["等高模型", "一半模型", "综合进阶"] },
+                  { "lessonNo": 3, "topic": "梯形中的模型", "points": ["风筝模型", "蝴蝶模型"] },
+                  { "lessonNo": 13, "topic": "因数与倍数综合", "points": ["最大公因数和最小公倍数性质及应用", "因数个数公式"] }
+                ]
+              },
+              {
+                "module": "计算",
+                "lessons": [
+                  { "lessonNo": 4, "topic": "小数混合运算", "points": ["小数乘法", "小数除法", "综合应用"] },
+                  { "lessonNo": 5, "topic": "小数巧算", "points": ["加减巧算", "乘除巧算", "巧算综合"] },
+                  { "lessonNo": 6, "topic": "小数除法应用", "points": ["归一归总问题", "小数除法应用进阶"] },
+                  { "lessonNo": 10, "topic": "奇偶性分析", "points": ["加减奇偶性", "乘除奇偶性", "奇偶性应用"] }
+                ]
+              },
+              {
+                "module": "行程",
+                "lessons": [
+                  { "lessonNo": 7, "topic": "环形跑道", "points": ["环形相遇", "环形追及", "综合运用"] },
+                  { "lessonNo": 11, "topic": "位值原理", "points": ["数的组成", "位值原理的应用"] }
+                ]
+              },
+              {
+                "module": "计数",
+                "lessons": [
+                  { "lessonNo": 9, "topic": "数列与数表进阶", "points": ["长方形数表", "三角形数表", "综合运用"] },
+                  { "lessonNo": 12, "topic": "因数与倍数(二)", "points": ["基础特征", "互质概念", "倍数关系", "分解质因数的应用"] }
+                ]
+              },
+              {
+                "module": "数论",
+                "lessons": [
+                  { "lessonNo": 14, "topic": "余数的性质", "points": ["余数基本性质", "同余定理"] },
+                  { "lessonNo": 15, "topic": "定义新运算", "points": ["直接运算型", "观察规律型"] },
+                  { "lessonNo": 16, "topic": "方程初步", "points": ["用字母表示数", "解简易方程"] }
+                ]
+              }
+            ]
+          },
+          {
+            "classType": "创新班",
+            "modules": [
+              {
+                "module": "计算",
+                "lessons": [
+                  { "lessonNo": 1, "topic": "计算综合", "points": ["分组凑整", "分拆", "整体法", "补一法", "积不变", "提取公因数", "二次分配"] },
+                  { "lessonNo": 2, "topic": "比与比例基础", "points": ["比的认识与基本性质", "比与分数小数互化", "比例的性质"] },
+                  { "lessonNo": 4, "topic": "复杂方程", "points": ["复杂方程的解法"] }
+                ]
+              },
+              {
+                "module": "几何",
+                "lessons": [
+                  { "lessonNo": 3, "topic": "等高模型", "points": ["知面积求边比/知边比求面积", "构造等高模型", "多次等高模型应用"] },
+                  { "lessonNo": 8, "topic": "鸟头模型", "points": ["鸟头模型的认识与应用", "复合鸟头模型"] },
+                  { "lessonNo": 12, "topic": "相似模型", "points": ["金字塔模型", "沙漏模型"] },
+                  { "lessonNo": 13, "topic": "蝴蝶模型", "points": ["风筝模型结论及应用", "蝴蝶模型结论及应用"] }
+                ]
+              },
+              {
+                "module": "应用题",
+                "lessons": [
+                  { "lessonNo": 5, "topic": "列方程组解应用题", "points": ["直接设元", "间接设元", "设而不求"] },
+                  { "lessonNo": 6, "topic": "比例应用题", "points": ["见比设份", "变比问题(单量/和/差不变)", "方程解比例应用题"] },
+                  { "lessonNo": 9, "topic": "分数应用题1", "points": ["单位“1”的认识", "量率对应"] },
+                  { "lessonNo": 11, "topic": "工程问题", "points": ["基本工程问题", "分干合想", "合干分想(请假问题)", "对比分析"] },
+                  { "lessonNo": 14, "topic": "牛吃草", "points": ["基本牛吃草问题", "类牛吃草", "衰减型"] }
+                ]
+              },
+              {
+                "module": "数论与计数",
+                "lessons": [
+                  { "lessonNo": 10, "topic": "分解质因数的妙用 II", "points": ["因数个数定理", "因数和定理"] },
+                  { "lessonNo": 15, "topic": "排列组合 II", "points": ["优限法", "排除法", "捆绑法", "插空法", "大除法"] }
+                ]
+              },
+              {
+                "module": "行程",
+                "lessons": [
+                  { "lessonNo": 16, "topic": "多次相遇和追及", "points": ["直线中的多次相遇与追及"] }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "语文",
+        "classTypes": [
+          {
+            "classType": "成长班",
+            "modules": [
+              {
+                "module": "阅读",
+                "lessons": [
+                  { "lessonNo": 1, "topic": "物皆有情——借物抒情", "points": ["借物抒情表现手法", "通过物体会作者感情"] },
+                  { "lessonNo": 2, "topic": "段落的作用(一)", "points": ["开头和过渡段落的作用"] },
+                  { "lessonNo": 4, "topic": "段落的作用(二)", "points": ["结尾段落的作用"] },
+                  { "lessonNo": 5, "topic": "理解句子的含义", "points": ["理解句子含义题型及解题方法"] },
+                  { "lessonNo": 8, "topic": "说明方法与语言特点品析", "points": ["说明方法及作用", "说明文语言特点分析"] },
+                  { "lessonNo": 10, "topic": "静态描写与动态描写", "points": ["静态、动态描写及动静结合作用"] },
+                  { "lessonNo": 12, "topic": "品味小古文", "points": ["文言文知识积累与课内内容"] },
+                  { "lessonNo": 13, "topic": "非连续性文本理解", "points": ["图表数据提取关键信息"] },
+                  { "lessonNo": 14, "topic": "经典文学之《三国演义》", "points": ["主要情节与人物特点"] },
+                  { "lessonNo": 15, "topic": "概括叙事类文章的基本方法", "points": ["句段摘录法", "要素归纳法"] },
+                  { "lessonNo": 16, "topic": "概括文章中心思想", "points": ["分清主要内容与中心思想", "提炼情感与道理"] }
+                ]
+              },
+              {
+                "module": "基础",
+                "lessons": [
+                  { "lessonNo": 6, "topic": "句子的综合训练", "points": ["缩句方法", "双重否定句改写", "直述句变转述句"] }
+                ]
+              },
+              {
+                "module": "作文",
+                "lessons": [
+                  { "lessonNo": 3, "topic": "《二十年后的家乡》", "points": ["列提纲分段叙述想象作文"] },
+                  { "lessonNo": 9, "topic": "《我想对您说》", "points": ["书信格式作文"] },
+                  { "lessonNo": 11, "topic": "《即景》", "points": ["写景作文技巧"] }
+                ]
+              }
+            ]
+          },
+          {
+            "classType": "实验班",
+            "modules": [
+              {
+                "module": "阅读",
+                "lessons": [
+                  { "lessonNo": 1, "topic": "物皆有情——借物抒情", "points": ["识别物与情感关联并赏析"] },
+                  { "lessonNo": 2, "topic": "段落的作用(一)", "points": ["开头段落典型作用与过渡段承上启下作用"] },
+                  { "lessonNo": 4, "topic": "段落的作用(二)", "points": ["结尾段总结升华作用分析"] },
+                  { "lessonNo": 5, "topic": "理解句子的含义", "points": ["抓关键词+联系上下文解题法"] },
+                  { "lessonNo": 6, "topic": "分析人物形象", "points": ["语言动作神态角度剖析人物评价"] },
+                  { "lessonNo": 8, "topic": "说明方法与语言特点品析", "points": ["说明方法辨析与语言准确性严密性赏析"] },
+                  { "lessonNo": 10, "topic": "静态描写与动态描写", "points": ["动静结合手法作用赏析"] },
+                  { "lessonNo": 12, "topic": "品味小古文", "points": ["文言实词虚词及基础句式"] },
+                  { "lessonNo": 13, "topic": "非连续性文本", "points": ["图表数据快速提取与概括"] },
+                  { "lessonNo": 14, "topic": "经典文学之《三国演义》", "points": ["核心情节人物关系与性格剖析"] },
+                  { "lessonNo": 15, "topic": "概括叙事类文章的基本方法", "points": ["句段摘录法与要素归纳法"] },
+                  { "lessonNo": 16, "topic": "概括文章中心思想", "points": ["关键信息匹配与主旨提炼"] }
+                ]
+              },
+              {
+                "module": "作文",
+                "lessons": [
+                  { "lessonNo": 3, "topic": "《二十年后的家乡》", "points": ["列提纲分段构思未来场景"] },
+                  { "lessonNo": 9, "topic": "《我想对您说》", "points": ["规范书信格式与真挚抒情"] },
+                  { "lessonNo": 11, "topic": "《即景》", "points": ["移步换景、多感官描写与情景交融"] }
+                ]
+              }
+            ]
+          },
+          {
+            "classType": "创新班",
+            "modules": [
+              {
+                "module": "人文经典",
+                "lessons": [
+                  { "lessonNo": 1, "topic": "鬼谷子", "points": ["赏析《马陵之战》"] },
+                  { "lessonNo": 2, "topic": "毛泽东诗词", "points": ["赏析《七律·长征》《沁园春·雪》"] },
+                  { "lessonNo": 5, "topic": "孔子", "points": ["赏析《孔子学琴》《论语》十二章"] },
+                  { "lessonNo": 6, "topic": "朱自清", "points": ["赏析《匆匆》"] },
+                  { "lessonNo": 8, "topic": "孟子", "points": ["赏析《生于忧患，死于安乐》"] },
+                  { "lessonNo": 9, "topic": "巴金", "points": ["赏析《小狗包弟》"] },
+                  { "lessonNo": 11, "topic": "老庄", "points": ["赏析《道德经》节选与《惠子相梁》"] },
+                  { "lessonNo": 12, "topic": "老舍", "points": ["赏析《在烈日和暴雨下》"] },
+                  { "lessonNo": 14, "topic": "韩非子", "points": ["赏析《守株待兔》《智子疑邻》"] },
+                  { "lessonNo": 15, "topic": "沈从文", "points": ["赏析《边城》节选"] }
+                ]
+              },
+              {
+                "module": "阅读",
+                "lessons": [
+                  { "lessonNo": 3, "topic": "典型事例析人物", "points": ["通过典型事例分析人物特点"] },
+                  { "lessonNo": 10, "topic": "文章概括大综合", "points": ["概括文章主要内容方法"] },
+                  { "lessonNo": 13, "topic": "文章中心感悟深", "points": ["概括文章中心思想常见方法"] }
+                ]
+              },
+              {
+                "module": "作文",
+                "lessons": [
+                  { "lessonNo": 4, "topic": "学“反转正”", "points": ["“反转正”写作方法"] },
+                  { "lessonNo": 7, "topic": "学独特表情动作", "points": ["人物独特表情动作描写"] },
+                  { "lessonNo": 16, "topic": "学“道具为引”", "points": ["“道具为引”作文线索方法"] }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "英语",
+        "classTypes": [
+          {
+            "classType": "成长班",
+            "lessons": [
+              { "lessonNo": 1, "topic": "U1 Good Habits I", "points": ["习惯培养词汇", "bl字母组合发音"] },
+              { "lessonNo": 2, "topic": "U1 Good Habits II", "points": ["一般现在时动词三单变化规则"] },
+              { "lessonNo": 3, "topic": "U2 I feel good I", "points": ["情绪状态形容词与频率副词", "cl字母组合发音"] },
+              { "lessonNo": 4, "topic": "U2 I feel good II", "points": ["一般现在时否定句句型结构"] },
+              { "lessonNo": 5, "topic": "U3 Hobbies I", "points": ["爱好词汇", "br字母组合发音"] },
+              { "lessonNo": 6, "topic": "U3 Hobbies II", "points": ["一般现在时疑问句句型结构"] },
+              { "lessonNo": 7, "topic": "U4 safety first", "points": ["祈使句肯否形式", "情态动词should/shouldn't用法", "gr字母组合发音"] },
+              { "lessonNo": 9, "topic": "U5 At weekends I", "points": ["周末活动词汇", "tr字母组合发音"] },
+              { "lessonNo": 10, "topic": "U5 At weekends II", "points": ["一般现在时频率副词用法"] },
+              { "lessonNo": 11, "topic": "U6 Getting along with others (1)", "points": ["人际交往词汇", "dr字母组合发音"] },
+              { "lessonNo": 12, "topic": "U6 Getting along with others (2)", "points": ["Why引导的特殊疑问句(why don't/why not)"] },
+              { "lessonNo": 13, "topic": "U7 Shopping smart (1)", "points": ["购物与商品词汇"] },
+              { "lessonNo": 14, "topic": "U7 Shopping smart (2)", "points": ["20-99数字", "How much句型"] },
+              { "lessonNo": 15, "topic": "U8 We love festivals (1)", "points": ["中外节日及活动词汇"] },
+              { "lessonNo": 16, "topic": "U8 We love festivals (2)", "points": ["一般现在时描述习俗", "时间介词in/on用法"] }
+            ]
+          },
+          {
+            "classType": "实验班",
+            "lessons": [
+              { "lessonNo": 1, "topic": "Seeing the doctor", "points": ["for加时间段", "Don't.../mustn't...表禁止祈使句"] },
+              { "lessonNo": 2, "topic": "Not a baby", "points": ["非整点时间past/to", "时间介词at/in/from", "反身代词"] },
+              { "lessonNo": 3, "topic": "语法专项", "points": ["方位介词+时间介词"] },
+              { "lessonNo": 4, "topic": "The weekend", "points": ["be动词一般过去时was/were", "介词on用于日期星期前", "there be过去时"] },
+              { "lessonNo": 5, "topic": "The car race", "points": ["hundred确数/概数表达", "时间介词at/in/on"] },
+              { "lessonNo": 6, "topic": "He's awful", "points": ["动词过去式规则变化", "助动词did构成疑问句"] },
+              { "lessonNo": 9, "topic": "Asking ways", "points": ["一般过去时叙述经历", "副词修饰动词", "不规则动词过去式"] },
+              { "lessonNo": 10, "topic": "Shopping", "points": ["一般现在时vs一般过去时区分", "ago表过去时间"] },
+              { "lessonNo": 11, "topic": "Illness", "points": ["多个时间词顺序", "带情态动词的否定疑问句"] },
+              { "lessonNo": 12, "topic": "Shopping Plan", "points": ["have got用法", "some/any", "连词or", "many/much/a lot of修饰可数不可数名词"] },
+              { "lessonNo": 13, "topic": "Food", "points": ["have不同时态问答", "三餐前零冠词"] },
+              { "lessonNo": 14, "topic": "Holiday", "points": ["现在完成时构成与肯否疑问变化"] },
+              { "lessonNo": 15, "topic": "Film history", "points": ["have been to句型", "过去分词规则与不规则变化"] },
+              { "lessonNo": 16, "topic": "Cars", "points": ["现在完成时+一般过去时连用与区别"] }
+            ]
+          },
+          {
+            "classType": "创新班",
+            "lessons": [
+              { "lessonNo": 1, "topic": "A pleasant climate (1)", "points": ["天气气候词汇", "上下文推测词义"] },
+              { "lessonNo": 2, "topic": "A pleasant climate (2)", "points": ["12个月份词汇", "特殊疑问句What...like?"] },
+              { "lessonNo": 3, "topic": "An interesting climate (1)", "points": ["气候方位词汇"] },
+              { "lessonNo": 4, "topic": "An interesting climate (2)", "points": ["国家与国籍形容词转换及问答"] },
+              { "lessonNo": 5, "topic": "Daily family life (1)", "points": ["家庭生活词汇与时间顺序复述"] },
+              { "lessonNo": 6, "topic": "Daily family life (2)", "points": ["频率副词在一般现在时中的运用"] },
+              { "lessonNo": 9, "topic": "An unusual day (1)", "points": ["整点时间表达与问答"] },
+              { "lessonNo": 10, "topic": "An unusual day (2)", "points": ["一般现在时和现在进行时对比及标志词"] },
+              { "lessonNo": 11, "topic": "At the stationer's (1)", "points": ["文具购物词汇"] },
+              { "lessonNo": 12, "topic": "At the stationer's (2)", "points": ["选择疑问句含义及结构"] },
+              { "lessonNo": 13, "topic": "A bad cold (1)", "points": ["感官动词look/feel作系动词的主系表结构"] },
+              { "lessonNo": 14, "topic": "A bad cold (2)", "points": ["疾病词汇与What's the matter with句型"] },
+              { "lessonNo": 15, "topic": "Health advice", "points": ["should/shouldn't提建议与must/mustn't表命令"] }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "grade": "六年级",
+    "subjects": [
+      {
+        "subject": "数学",
+        "classTypes": [
+          {
+            "classType": "成长班",
+            "modules": [
+              {
+                "module": "计算",
+                "lessons": [
+                  { "lessonNo": 1, "topic": "小数的巧算", "points": ["小数乘法凑整巧算", "分配律运用", "巧算综合"] },
+                  { "lessonNo": 2, "topic": "小数分数巧算", "points": ["基础混合运算", "复杂混合运算", "巧算综合"] },
+                  { "lessonNo": 5, "topic": "分身之术(一)", "points": ["连锁约分", "乘法分配律"] }
+                ]
+              },
+              {
+                "module": "应用题",
+                "lessons": [
+                  { "lessonNo": 3, "topic": "“1”的绝技(二)", "points": ["找“比”字句单位“1”", "“比”字句分数应用题"] },
+                  { "lessonNo": 4, "topic": "生活中的分段计费", "points": ["给千米数求钱数", "给钱数求千米数", "综合分段计费"] },
+                  { "lessonNo": 6, "topic": "“1”的绝技(三)", "points": ["量率对应", "转化单位“1”"] },
+                  { "lessonNo": 7, "topic": "比的应用", "points": ["基础认识", "基础运用", "综合运用"] },
+                  { "lessonNo": 15, "topic": "比例尺", "points": ["比例尺的认识", "比例尺的应用"] },
+                  { "lessonNo": 16, "topic": "确定位置", "points": ["基础位置", "综合路线", "综合运用"] }
+                ]
+              },
+              {
+                "module": "计算与应用题",
+                "lessons": [
+                  { "lessonNo": 9, "topic": "比与比例", "points": ["图形缩放", "解比例", "综合应用"] }
+                ]
+              },
+              {
+                "module": "行程",
+                "lessons": [
+                  { "lessonNo": 10, "topic": "行走中的秘密", "points": ["时间相同", "路程相同"] }
+                ]
+              },
+              {
+                "module": "几何",
+                "lessons": [
+                  { "lessonNo": 11, "topic": "完美图形(二)", "points": ["不规则图形周长", "圆周长的应用"] },
+                  { "lessonNo": 12, "topic": "完美图形(三)", "points": ["圆的面积", "圆的组合图形"] },
+                  { "lessonNo": 13, "topic": "以“形”补“形”", "points": ["巧求面积常用方法", "差不变原理"] }
+                ]
+              },
+              {
+                "module": "计数",
+                "lessons": [
+                  { "lessonNo": 14, "topic": "体育比赛中的数学", "points": ["比赛赛制", "场次积分", "综合应用"] }
+                ]
+              }
+            ]
+          },
+          {
+            "classType": "实验班",
+            "modules": [
+              {
+                "module": "计算",
+                "lessons": [
+                  { "lessonNo": 1, "topic": "小数分数巧算", "points": ["基础混合运算", "复杂混合运算", "巧算综合"] },
+                  { "lessonNo": 2, "topic": "分身之术(一)", "points": ["连锁约分", "乘法分配律"] },
+                  { "lessonNo": 3, "topic": "分数计算(三)", "points": ["裂差型运算", "裂和型运算", "综合应用"] }
+                ]
+              },
+              {
+                "module": "应用题",
+                "lessons": [
+                  { "lessonNo": 4, "topic": "分数应用题", "points": ["给一差二", "水结冰，冰化水", "综合应用"] },
+                  { "lessonNo": 5, "topic": "工程问题(二)", "points": ["“请假”型", "助人为乐型", "轮流工作型"] },
+                  { "lessonNo": 6, "topic": "比的应用", "points": ["基础应用", "不变量", "复合比"] },
+                  { "lessonNo": 7, "topic": "比与比例", "points": ["比例", "解比例", "综合运用"] },
+                  { "lessonNo": 9, "topic": "行走中的秘密", "points": ["时间相同", "路程相同"] },
+                  { "lessonNo": 16, "topic": "多次相遇与追及", "points": ["直线跑道上的多次相遇与追及", "环形跑道上的多次相遇与追及"] }
+                ]
+              },
+              {
+                "module": "几何",
+                "lessons": [
+                  { "lessonNo": 10, "topic": "燕尾模型", "points": ["燕尾定理", "定理应用", "综合进阶"] },
+                  { "lessonNo": 12, "topic": "以“形”补“形”", "points": ["巧求面积常用方法", "差不变原理"] },
+                  { "lessonNo": 13, "topic": "圆与扇形", "points": ["扇形的面积", "扇形的应用"] },
+                  { "lessonNo": 15, "topic": "圆柱与圆锥(一)", "points": ["基本认识", "表面积", "体积"] }
+                ]
+              },
+              {
+                "module": "行程与数论",
+                "lessons": [
+                  { "lessonNo": 11, "topic": "钟表问题", "points": ["基本时钟问题", "两针“交换”位置"] },
+                  { "lessonNo": 14, "topic": "染色问题", "points": ["简单染色问题", "复杂染色问题", "传球法"] }
+                ]
+              }
+            ]
+          },
+          {
+            "classType": "创新班",
+            "modules": [
+              {
+                "module": "计算",
+                "lessons": [
+                  { "lessonNo": 1, "topic": "工程问题 II", "points": ["请假工程问题", "交替工程问题", "助人为乐工程问题", "变速工程问题"] },
+                  { "lessonNo": 5, "topic": "比例II与列表分析", "points": ["化连比", "变比问题", "列方程解比例问题"] }
+                ]
+              },
+              {
+                "module": "几何",
+                "lessons": [
+                  { "lessonNo": 2, "topic": "切片与染色", "points": ["切片法", "标数法", "立体图形染色专题"] },
+                  { "lessonNo": 3, "topic": "圆柱圆锥", "points": ["圆锥圆柱计算公式", "圆柱切割问题", "圆柱圆锥的实际应用"] },
+                  { "lessonNo": 7, "topic": "平方数", "points": ["完全平方数", "完全平方数的因数个数的应用", "完全平方数的运用"] },
+                  { "lessonNo": 13, "topic": "几何综合进阶1", "points": ["直线型几何综合", "几何模型综合(等积、一半、等高、鸟头、风筝、蝴蝶、燕尾)"] },
+                  { "lessonNo": 16, "topic": "几何综合进阶 II", "points": ["巧求曲线图形周长", "巧求曲线图形面积(整体减空白、割补、差不变、容斥)"] }
+                ]
+              },
+              {
+                "module": "应用题",
+                "lessons": [
+                  { "lessonNo": 4, "topic": "公式类", "points": ["平方和", "立方和", "整数裂项"] },
+                  { "lessonNo": 6, "topic": "扶梯问题", "points": ["顺逆扶梯基础问题", "扶梯中的相遇追及问题"] },
+                  { "lessonNo": 10, "topic": "列方程解复杂应用题", "points": ["直接设元法(分数类)", "间接设元法"] },
+                  { "lessonNo": 11, "topic": "列方程组解应用题", "points": ["方程组的简单应用", "列方程组解应用题"] }
+                ]
+              },
+              {
+                "module": "组合与数论",
+                "lessons": [
+                  { "lessonNo": 9, "topic": "逻辑推理", "points": ["假设法推理", "矛盾法", "列表分析"] },
+                  { "lessonNo": 14, "topic": "数论综合", "points": ["整除特征", "试除法"] }
+                ]
+              },
+              {
+                "module": "行程",
+                "lessons": [
+                  { "lessonNo": 12, "topic": "变速行程", "points": ["分段行程问题", "比例法解变速问题"] },
+                  { "lessonNo": 15, "topic": "行程综合", "points": ["基础相遇追及", "火车过桥", "流水行船"] }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "语文",
+        "classTypes": [
+          {
+            "classType": "成长班",
+            "modules": [
+              {
+                "module": "阅读",
+                "lessons": [
+                  { "lessonNo": 1, "topic": "写景文学之赏析句子", "points": ["从修辞手法角度赏析句子"] },
+                  { "lessonNo": 3, "topic": "小说阅读方法探究", "points": ["小说三要素及阅读方法"] },
+                  { "lessonNo": 5, "topic": "说明文阅读全攻略", "points": ["说明文阅读解题技巧"] },
+                  { "lessonNo": 6, "topic": "写人文学之人物形象分析", "points": ["通过人物细节描写分析人物形象"] },
+                  { "lessonNo": 8, "topic": "记事文学之环境的作用", "points": ["记事类阅读中环境描写的作用"] },
+                  { "lessonNo": 15, "topic": "非连续性文本理解", "points": ["非连续文本特点及答题思路"] },
+                  { "lessonNo": 16, "topic": "名篇精读《被老师读作文的时候》", "points": ["提取整合信息题型", "重点词句含义题型"] }
+                ]
+              },
+              {
+                "module": "基础与文言文",
+                "lessons": [
+                  { "lessonNo": 10, "topic": "专项内容之句型转换", "points": ["句型转换常见题型及解题方法"] },
+                  { "lessonNo": 12, "topic": "专项内容之修改病句", "points": ["病句常见题型及解题方法"] },
+                  { "lessonNo": 14, "topic": "小古文赏析", "points": ["常见文言词语含义及答题技巧"] }
+                ]
+              },
+              {
+                "module": "写作",
+                "lessons": [
+                  { "lessonNo": 2, "topic": "多彩的活动", "points": ["点面结合写法", "引入-过程-升华结构"] },
+                  { "lessonNo": 4, "topic": "笔尖流出的故事", "points": ["悬念、突转、细节叙事技巧"] },
+                  { "lessonNo": 9, "topic": "围绕中心意思写", "points": ["以小见大立意方法"] },
+                  { "lessonNo": 11, "topic": "《插上科学的翅膀飞》", "points": ["科幻故事构思写作"] },
+                  { "lessonNo": 13, "topic": "《有你，真好》", "points": ["通过典型事件与场景描写表达情感"] }
+                ]
+              }
+            ]
+          },
+          {
+            "classType": "实验班",
+            "modules": [
+              {
+                "module": "阅读",
+                "lessons": [
+                  { "lessonNo": 1, "topic": "分析标题的作用", "points": ["标题多维作用辨析", "定位-提取-关联-整合答题范式"] },
+                  { "lessonNo": 3, "topic": "小说阅读方法探究", "points": ["小说三要素分析法", "主题探究与人物评价高阶答题"] },
+                  { "lessonNo": 5, "topic": "重点段落的作用", "points": ["开头、中间、结尾段结构与内容作用"] },
+                  { "lessonNo": 6, "topic": "写人文学之人物形象分析", "points": ["外貌语言动作描写提炼", "提取特点-文本佐证答题范式"] },
+                  { "lessonNo": 8, "topic": "记事文学之环境的作用", "points": ["烘托气氛、塑造人物、推动情节、暗示主题作用"] },
+                  { "lessonNo": 15, "topic": "非连续性文本理解", "points": ["定位-推理-概括-应用阅读路径"] },
+                  { "lessonNo": 16, "topic": "名篇精读《被老师读作文的时候》", "points": ["提取整合信息与重点词句含义题型"] }
+                ]
+              },
+              {
+                "module": "基础与古诗文",
+                "lessons": [
+                  { "lessonNo": 10, "topic": "古代诗歌阅读", "points": ["诗歌题材与意象象征", "炼字、析句、悟情赏析方法"] },
+                  { "lessonNo": 12, "topic": "专项内容之修改病句", "points": ["一读二找三改四查修改复杂病句"] },
+                  { "lessonNo": 14, "topic": "小古文赏析", "points": ["文言实词、虚词、通假字及翻译赏析"] }
+                ]
+              },
+              {
+                "module": "写作",
+                "lessons": [
+                  { "lessonNo": 2, "topic": "多彩的活动", "points": ["点面结合与引入-过程-升华结构"] },
+                  { "lessonNo": 4, "topic": "笔尖流出的故事", "points": ["冲突设定、悬念转折与环境烘托"] },
+                  { "lessonNo": 9, "topic": "围绕中心意思写", "points": ["以小见大立意与细节场景渲染"] },
+                  { "lessonNo": 11, "topic": "《插上科学的翅膀飞》", "points": ["科幻设定与冲突悬念构思"] },
+                  { "lessonNo": 13, "topic": "《有你，真好》", "points": ["以事传情、以景衬情与对比烘托"] }
+                ]
+              }
+            ]
+          },
+          {
+            "classType": "创新班",
+            "modules": [
+              {
+                "module": "古典文学与诗歌",
+                "lessons": [
+                  { "lessonNo": 1, "topic": "《水浒传》", "points": ["主要情节与人物特征", "赏析《鲁提辖拳打镇关西》"] },
+                  { "lessonNo": 5, "topic": "《红楼梦》", "points": ["赏析《刘姥姥进大观园》"] },
+                  { "lessonNo": 8, "topic": "哲理寓言类文言文", "points": ["翻译文言文基本方法与把握寓意"] },
+                  { "lessonNo": 9, "topic": "《聊斋志异》", "points": ["赏析《狼》和《崂山道士》"] },
+                  { "lessonNo": 14, "topic": "纳兰性德", "points": ["赏析《长相思》《木兰花令》"] }
+                ]
+              },
+              {
+                "module": "外国文学",
+                "lessons": [
+                  { "lessonNo": 4, "topic": "文艺复兴文学汇总", "points": ["赏析《罗密欧与朱丽叶》"] },
+                  { "lessonNo": 6, "topic": "启蒙主义文学汇总", "points": ["赏析《鲁滨逊漂流记》"] },
+                  { "lessonNo": 10, "topic": "浪漫主义文学汇总", "points": ["赏析《一滴水、一滴泪》《西风颂》"] },
+                  { "lessonNo": 15, "topic": "现实主义文学汇总", "points": ["赏析《红与黑》"] }
+                ]
+              },
+              {
+                "module": "阅读",
+                "lessons": [
+                  { "lessonNo": 3, "topic": "说明文知识点汇总", "points": ["说明方法及作用", "评析说明文语言答题思路"] },
+                  { "lessonNo": 12, "topic": "秘籍传授(上)", "points": ["标题、词语、句子、段落作用分析方法"] },
+                  { "lessonNo": 13, "topic": "秘籍传授(下)", "points": ["概括文章", "人物形象与描写作用", "环境描写作用", "谈体会启示思路"] }
+                ]
+              },
+              {
+                "module": "写作",
+                "lessons": [
+                  { "lessonNo": 2, "topic": "读《福尔摩斯》学特点", "points": ["“人物特点”写作技法"] },
+                  { "lessonNo": 7, "topic": "学“心景结合”", "points": ["“心景结合”写作技法"] },
+                  { "lessonNo": 11, "topic": "跟村上春树学新鲜喻体", "points": ["新鲜喻体写作技法"] },
+                  { "lessonNo": 16, "topic": "学“表达四连环”", "points": ["“表达四连环”写作技法"] }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "subject": "英语",
+        "classTypes": [
+          {
+            "classType": "成长班",
+            "lessons": [
+              { "lessonNo": 1, "topic": "U1 Try your best", "points": ["一般过去时基本结构及陈述句型"] },
+              { "lessonNo": 2, "topic": "U2 Honesty I", "points": ["品质情绪词汇", "ea字母组合发音"] },
+              { "lessonNo": 3, "topic": "U2 Honesty II", "points": ["一般过去时一般疑问句及回答", "不规则动词过去式"] },
+              { "lessonNo": 4, "topic": "U3 Great people I", "points": ["职业品质词汇", "ar字母组合发音"] },
+              { "lessonNo": 5, "topic": "U3 Great people II", "points": ["一般过去时特殊疑问句"] },
+              { "lessonNo": 6, "topic": "U4 Getting together I", "points": ["序数词和农历生日表达", "er字母组合发音"] },
+              { "lessonNo": 7, "topic": "U4 Getting together II", "points": ["序数词表达与应用"] },
+              { "lessonNo": 9, "topic": "U5 Keeping our city clean (1)", "points": ["环保词汇", "ir字母组合发音"] },
+              { "lessonNo": 10, "topic": "U5 Keeping our city clean (2)", "points": ["一般将来时will陈述句用法"] },
+              { "lessonNo": 11, "topic": "U6 Going green (1)", "points": ["绿色生活词汇", "or字母组合发音"] },
+              { "lessonNo": 12, "topic": "U6 Going green (2)", "points": ["一般将来时will疑问句用法"] },
+              { "lessonNo": 13, "topic": "U7 Old things, new life (1)", "points": ["旧物利用词汇", "ur字母组合发音"] },
+              { "lessonNo": 14, "topic": "U7 Old things, new life (2)", "points": ["感叹句型What&How用法"] },
+              { "lessonNo": 15, "topic": "U8 Then and now (1)", "points": ["过去与现在生活变化词汇"] },
+              { "lessonNo": 16, "topic": "U8 Then and now (2)", "points": ["一般过去时和一般现在时对比"] },
+              { "lessonNo": 17, "topic": "时态专题", "points": ["区分四大时态混合练习"] }
+            ]
+          },
+          {
+            "classType": "实验班",
+            "lessons": [
+              { "lessonNo": 1, "topic": "Hobbies and leisure (1)", "points": ["一般现在时、频率副词"] },
+              { "lessonNo": 2, "topic": "Hobbies and leisure (2)", "points": ["一般过去式与一般将来时结构用法区分"] },
+              { "lessonNo": 3, "topic": "Clothes and accessory (1)", "points": ["现在进行时、服装词汇"] },
+              { "lessonNo": 4, "topic": "Clothes and accessory (2)", "points": ["分析文章因果关系"] },
+              { "lessonNo": 8, "topic": "Clothing (1)", "points": ["理解对话同义词"] },
+              { "lessonNo": 9, "topic": "Clothing (2)", "points": ["形容词性物主代词与名词性物主代词用法"] },
+              { "lessonNo": 10, "topic": "Health (1)", "points": ["情态动词与健康词汇"] },
+              { "lessonNo": 11, "topic": "Health (2)", "points": ["宾语从句概念及that引导宾语从句结构"] },
+              { "lessonNo": 12, "topic": "Health (3)", "points": ["动词不定式"] },
+              { "lessonNo": 13, "topic": "Health (4)", "points": ["一般现在时下直接引语和间接引语转换"] },
+              { "lessonNo": 14, "topic": "Education (1)", "points": ["教育词汇与猜测理由分析"] },
+              { "lessonNo": 15, "topic": "Education (2)", "points": ["too/very/enough描述程度", "反义疑问句"] },
+              { "lessonNo": 17, "topic": "时态专题", "points": ["四大时态(一般现在/过去/将来/现在进行时)系统复习"] }
+            ]
+          },
+          {
+            "classType": "创新班",
+            "lessons": [
+              { "lessonNo": 1, "topic": "Hobbies and leisure (1)", "points": ["机场标识与语境身份意图推断"] },
+              { "lessonNo": 2, "topic": "Hobbies and leisure (2)", "points": ["一般过去式与一般将来时(will/be going to)对比转换"] },
+              { "lessonNo": 3, "topic": "Clothes and accessory (1)", "points": ["服饰类同义/近义表达与文化解读"] },
+              { "lessonNo": 4, "topic": "Clothes and accessory (2)", "points": ["多层因果逻辑梳理"] },
+              { "lessonNo": 5, "topic": "Clothing (1)", "points": ["同义词、近义词及上下义表达替换"] },
+              { "lessonNo": 6, "topic": "Clothing (2)", "points": ["形容词性/名词性物主代词易混辨析与句式改写"] },
+              { "lessonNo": 9, "topic": "Health (1)", "points": ["急救健康词汇与论证逻辑分析"] },
+              { "lessonNo": 10, "topic": "Health (2)", "points": ["that及if/whether引导的宾语从句语序与时态呼应"] },
+              { "lessonNo": 11, "topic": "Health (3)", "points": ["旅行健康复合词汇与推理"] },
+              { "lessonNo": 12, "topic": "Health (4)", "points": ["一般现在时/过去时直接引语与间接引语复杂转换"] },
+              { "lessonNo": 13, "topic": "Education (1)", "points": ["学术表达与批判性阅读"] },
+              { "lessonNo": 14, "topic": "Education (2)", "points": ["进阶程度副词(extremely/quite/fairly)与复杂反义疑问句"] },
+              { "lessonNo": 15, "topic": "单词专题", "points": ["词根词缀、同义/反义与固定搭配"] },
+              { "lessonNo": 16, "topic": "时态专题", "points": ["四大时态呼应与长难句时态分析"] }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

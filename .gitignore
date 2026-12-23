@@ -1,0 +1,28 @@
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Go / Backend & Parser binaries & runtime uploads
+backend/bin/
+backend/uploads/
+paper-parser/bin/
+*.exe
+*.out
+*.log
+*.tar.gz
+
+# Proprietary large syllabus archive assets
+小学3~6年级秋季大纲图片版+pdf版/
+小学3~6年级秋季大纲图片版+pdf版.zip

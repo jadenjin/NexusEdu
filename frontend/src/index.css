@@ -1,0 +1,132 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+:root {
+  --nexus-primary: #5B33B5;
+  --nexus-primary-dark: #4B2E9B;
+  --nexus-bg: #F6F4FE;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #F4F1FF 0%, #FAF9FF 50%, #F2EEFF 100%);
+  min-height: 100vh;
+  font-family: Inter, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: #1F2937;
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.spark-hero {
+  background: linear-gradient(135deg, #4B2E9B 0%, #633BBF 55%, #5530AD 100%);
+  box-shadow: 0 12px 32px rgba(91, 51, 181, 0.18);
+}
+
+.spark-card {
+  background: #FFFFFF;
+  border: 1px solid #EAE6F7;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(91, 51, 181, 0.04);
+  transition: all 0.2s ease;
+}
+
+.spark-card-hover:hover {
+  border-color: #633BBF;
+  box-shadow: 0 10px 26px rgba(91, 51, 181, 0.12);
+  transform: translateY(-2px);
+}
+
+.ai-badge {
+  background: linear-gradient(135deg, #6366F1 0%, #8B5CF6 100%);
+  color: #FFFFFF;
+  border: none;
+}
+
+.math-content img {
+  max-width: 100%;
+  max-height: 280px;
+  border-radius: 6px;
+  border: 1px solid #E5E7EB;
+  margin: 8px 0;
+  display: block;
+}
+
+.math-content p {
+  margin: 0.25rem 0;
+  line-height: 1.7;
+}
+
+/* A4 Cover Page & Print / PDF Export Rules */
+.report-cover-page {
+  background: linear-gradient(155deg, #F3EEFF 0%, #FFFFFF 45%, #FFFBF0 100%);
+  position: relative;
+  overflow: hidden;
+  min-height: 820px;
+  box-sizing: border-box;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 10mm 10mm;
+  }
+  html,
+  body {
+    background: #FFFFFF !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-break-avoid {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .print-page-break {
+    break-before: page;
+    page-break-before: always;
+  }
+  .report-page-wrapper {
+    padding: 0 !important;
+    min-height: auto !important;
+  }
+  .report-cover-page {
+    box-sizing: border-box !important;
+    height: 262mm !important;
+    max-height: 262mm !important;
+    min-height: 262mm !important;
+    padding: 12mm 11mm !important;
+    border-radius: 0 !important;
+    overflow: hidden !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+    break-after: page !important;
+    page-break-after: always !important;
+  }
+  .cover-main-grid {
+    display: grid !important;
+    grid-template-columns: 7fr 5fr !important;
+    gap: 18px !important;
+    margin-top: 18px !important;
+    margin-bottom: 18px !important;
+  }
+  .summary-top-grid {
+    display: grid !important;
+    grid-template-columns: 4fr 8fr !important;
+    gap: 14px !important;
+  }
+  .report-container {
+    max-width: 100% !important;
+    box-shadow: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+}
